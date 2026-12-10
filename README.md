@@ -6,7 +6,9 @@
 
 Онлайн-демо: <https://promo360.github.io/esp32-ai-web-games/sky-runner/>
 
-![](./sky-runner/screenshots/game.jpg)
+Видео: https://www.youtube.com/shorts/t9Ux8jzhE0o
+
+![](./sky-runner/screenshots/game.jpeg)
 
 ## Джойстик
 
