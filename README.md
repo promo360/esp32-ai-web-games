@@ -2,7 +2,7 @@
 
 ![Vibe Coded with DeepSeek V4.1 Flash Free](https://img.shields.io/badge/Vibe%20Coded%20with-DeepSeek%20V4.1%20Flash%20Free-blue)
 
-Браузерная 3D-аркада на Three.js, которой управляет BLE-джойстик на ESP32-C3 + MPU6050: прошивка читает акселерометр и гироскоп и отдаёт данные по Bluetooth Low Energy.
+Браузерная 3D-аркада на Three.js, которой управляет клавиатура или BLE-джойстик на ESP32-C3 + MPU6050: прошивка читает акселерометр и гироскоп и отдаёт данные по Bluetooth Low Energy.
 
 Онлайн-демо: <https://promo360.github.io/esp32-ai-web-games/sky-runner/>
 
