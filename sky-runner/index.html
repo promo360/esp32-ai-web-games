@@ -1099,7 +1099,7 @@ let touchPitch = 0;
 const BLE_SERVICE_UUID = '4fafc201-1fb5-459e-8fcc-c5c9c331914b';
 const BLE_CHARACTERISTIC_UUID = 'beb5483e-36e1-4688-b7f5-ea07361b26a8';
 const BLE_ROLL_SIGN = 1;
-const BLE_PITCH_SIGN = -1;
+const BLE_PITCH_SIGN = 1;
 const BLE_DEADZONE = 5;
 const BLE_MAX_TURN = 28;
 const BLE_MAX_PITCH = 25;
@@ -1271,8 +1271,8 @@ function updatePlaying(dt) {
     (keys.has('KeyA') || keys.has('ArrowLeft') ? 1 : 0) -
     (keys.has('KeyD') || keys.has('ArrowRight') ? 1 : 0);
   const keyPitch =
-    (keys.has('KeyW') || keys.has('ArrowUp') ? 1 : 0) -
-    (keys.has('KeyS') || keys.has('ArrowDown') ? 1 : 0);
+    (keys.has('KeyS') || keys.has('ArrowDown') ? 1 : 0) -
+    (keys.has('KeyW') || keys.has('ArrowUp') ? 1 : 0);
 
   const bleFresh = bleIsFresh();
   let bleTurn = 0;
