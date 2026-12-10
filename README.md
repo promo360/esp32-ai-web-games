@@ -4,6 +4,8 @@
 
 Браузерная 3D-аркада на Three.js, которой управляет BLE-джойстик на ESP32-C3 + MPU6050: прошивка читает акселерометр и гироскоп и отдаёт данные по Bluetooth Low Energy.
 
+Онлайн-демо: <https://promo360.github.io/esp32-ai-web-games/sky-runner/>
+
 ![](./sky-runner/screenshots/game.jpg)
 
 ![](./sky-runner/screenshots/photos.gif)
