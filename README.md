@@ -8,6 +8,12 @@
 
 ![](./sky-runner/screenshots/game.jpg)
 
+## Джойстик
+
+![](./sky-runner/screenshots/joystick.jpg)
+
+## Процесс сборки
+
 ![](./sky-runner/screenshots/photos.gif)
 
 ## Компоненты
